@@ -1,0 +1,503 @@
+[
+  {
+    "id": "freshnest",
+    "title": "FreshNest",
+    "category": "Full Stack",
+    "label": "Commerce platform",
+    "stack": [
+      "React",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Prisma",
+      "Expo"
+    ],
+    "description": "A multi-vendor grocery commerce platform with customer, seller, admin and delivery workflows — plus an Android app.",
+    "problem": "Fragmented shopping and order operations make it hard to coordinate small sellers and customers.",
+    "approach": "Built a React storefront and Expo mobile app backed by Express, Prisma and PostgreSQL. Integrated email OTP, Google sign-in, Razorpay test payments and a backend deployed on Render.",
+    "contribution": "Designed and developed the application across web, API and mobile layers.",
+    "features": [
+      "Customer storefront and mobile app",
+      "Email OTP and Google sign-in",
+      "Seller, admin and delivery workflows",
+      "Cart, ordering and tracking",
+      "Razorpay test integration",
+      "50 passing frontend and backend tests in v5.3.2",
+      "Backend deployment on Render and Expo/EAS Android build"
+    ],
+    "repo": "https://github.com/likithakl357-dev/FRESH-NEST",
+    "featured": true,
+    "art": "commerce",
+    "image": {
+      "src": "images/freshnest-login.webp",
+      "alt": "FreshNest email sign-in page with branded grocery storefront interface",
+      "caption": "FreshNest — email sign-in",
+      "width": 1917,
+      "height": 912
+    },
+    "highlights": [
+      "Web + Android",
+      "4 role-based workflows",
+      "50 passing tests (v5.3.2)"
+    ]
+  },
+  {
+    "id": "fall-detection",
+    "title": "AI Fall Detection V2",
+    "category": "AI / ML",
+    "label": "Computer vision",
+    "stack": [
+      "Python",
+      "OpenCV",
+      "MediaPipe",
+      "Pose estimation"
+    ],
+    "description": "A video-based prototype for recognising falls and differentiating everyday activities.",
+    "problem": "Falls may be confused with sitting or lying down when only single-frame features are used.",
+    "approach": "Combined pose features, body geometry and temporal state transitions to classify movement.",
+    "contribution": "Developed the complete project, including feature logic and iterative testing.",
+    "features": [
+      "Pose keypoints",
+      "Temporal state machine",
+      "Multi-video processing",
+      "Activity classification"
+    ],
+    "repo": "https://github.com/likithakl357-dev/AI-Fall-Detection-System",
+    "featured": true,
+    "art": "vision",
+    "image": {
+      "src": "images/fall-detection.webp",
+      "alt": "Fall detection prototype tracking a person with pose keypoints and a standing activity label",
+      "caption": "Fall detection — standing classification",
+      "width": 1788,
+      "height": 947
+    },
+    "highlights": [
+      "Pose estimation",
+      "Temporal state logic",
+      "Activity classification"
+    ]
+  },
+  {
+    "id": "wafer-defect",
+    "title": "Wafer Defect Detection",
+    "category": "AI / ML",
+    "label": "Industrial AI",
+    "stack": [
+      "Python",
+      "YOLOv8",
+      "Ultralytics"
+    ],
+    "description": "A computer vision experiment for identifying defects in semiconductor wafer images.",
+    "problem": "Visual defects require consistent inspection and annotation.",
+    "approach": "Used a YOLOv8 workflow for dataset preparation, training and detection.",
+    "contribution": "Configured the training and inference workflow for a CPU-constrained environment.",
+    "features": [
+      "Annotated defect dataset",
+      "YOLOv8 training and inference experiment",
+      "Crack and scratch visualisation"
+    ],
+    "repo": "https://github.com/likithakl357-dev/Wafer-Defect-Detection-YOLOv8",
+    "featured": true,
+    "art": "wafer",
+    "image": {
+      "src": "images/wafer-detection.png",
+      "alt": "YOLOv8 inference output highlighting crack and scratch bounding boxes on a wafer image",
+      "caption": "Wafer inspection — crack and scratch detections",
+      "width": 320,
+      "height": 240
+    },
+    "highlights": [
+      "YOLOv8",
+      "Defect localisation",
+      "Computer vision"
+    ]
+  },
+  {
+    "id": "trialtrack-ai",
+    "title": "TrialTrack AI",
+    "category": "Full Stack",
+    "label": "Clinical trial operations prototype",
+    "stack": [
+      "React",
+      "Vite",
+      "FastAPI",
+      "SQLAlchemy",
+      "SQLite"
+    ],
+    "description": "A clinical trial operations prototype for exploring structured study and participant workflows with synthetic data.",
+    "problem": "Trial operations involve coordinating study information and participant records.",
+    "approach": "Developed a React interface and FastAPI backend with relational data models. The demo uses synthetic data and is not clinically validated.",
+    "contribution": "Developed the application prototype.",
+    "features": [
+      "Study and participant workflows",
+      "API and relational database",
+      "Synthetic demo data"
+    ],
+    "repo": "https://github.com/likithakl357-dev/TrialTrack-AI",
+    "featured": false,
+    "art": "analytics",
+    "image": {
+      "src": "images/trialtrack-sign-in.webp",
+      "alt": "TrialTrack AI sign-in interface for the clinical research workspace",
+      "caption": "TrialTrack AI — clinical research workspace sign-in",
+      "width": 1917,
+      "height": 910
+    }
+  },
+  {
+    "id": "ip-sakti",
+    "title": "IP SAKTI Sahayak",
+    "category": "Full Stack",
+    "label": "Information retrieval prototype",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "Information retrieval"
+    ],
+    "description": "A retrieval-based assistant prototype for Ayurveda intellectual-property and regulatory information.",
+    "problem": "Specialised regulatory and intellectual-property information can be difficult to navigate.",
+    "approach": "Uses extractive retrieval over a demonstration corpus rather than a trained language model. English-only without optional translation integration.",
+    "contribution": "Developed the retrieval and API prototype.",
+    "features": [
+      "Document retrieval",
+      "Structured responses",
+      "Demonstration corpus"
+    ],
+    "repo": "https://github.com/likithakl357-dev/IP-SAKTI-Sahayak",
+    "featured": false,
+    "art": "code",
+    "image": {
+      "src": "images/ip-sakti-overview.webp",
+      "alt": "IP-SAKTI Sahayak workspace overview with Ayurveda IP and regulatory guidance tools",
+      "caption": "IP-SAKTI Sahayak — workspace overview",
+      "width": 1901,
+      "height": 912
+    }
+  },
+  {
+    "id": "skillbridge-ai",
+    "title": "SkillBridge AI",
+    "category": "Full Stack",
+    "label": "Skill-mapping prototype",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "SQLite",
+      "Keyword matching"
+    ],
+    "description": "A role-based platform exploring how academic skills match industry opportunities.",
+    "problem": "Students and industry teams need an interpretable way to compare skills with requirements.",
+    "approach": "Uses explainable keyword-set overlap to score matches in a FastAPI and SQLite prototype, rather than a trained AI model.",
+    "contribution": "Developed the platform prototype.",
+    "features": [
+      "Role-based workflows",
+      "Skill matching",
+      "Explainable score"
+    ],
+    "repo": "https://github.com/likithakl357-dev/SkillBridge-AI-Academia-Industry-Collaboration-Intelligent-Skill-Mapping-Platform",
+    "featured": false,
+    "art": "analytics",
+    "image": {
+      "src": "images/skillbridge-sign-in.webp",
+      "alt": "SkillBridge AI sign-in interface with a skills and opportunity introduction",
+      "caption": "SkillBridge AI — sign-in interface",
+      "width": 1917,
+      "height": 906
+    }
+  },
+  {
+    "id": "demand-forecasting",
+    "title": "Sales & Demand Forecasting",
+    "category": "AI / ML",
+    "label": "Predictive analytics",
+    "stack": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "Jupyter"
+    ],
+    "description": "A machine-learning notebook exploring sales and demand forecasting on synthetic historical data.",
+    "problem": "Planning inventory requires understanding changing sales patterns.",
+    "approach": "Compared forecasting models and generated a 30-day forecast using a synthetic dataset.",
+    "contribution": "Implemented the notebook-based modelling and evaluation workflow.",
+    "features": [
+      "Data exploration",
+      "Model comparison",
+      "30-day forecast"
+    ],
+    "repo": "https://github.com/likithakl357-dev/FUTURE_ML_01",
+    "featured": false,
+    "art": "analytics",
+    "image": {
+      "src": "images/sales-demand-forecast.webp",
+      "alt": "Line chart comparing actual and predicted sales over time",
+      "caption": "Sales and demand forecasting — actual vs. predicted sales",
+      "width": 1280,
+      "height": 506
+    }
+  },
+  {
+    "id": "ticket-classification",
+    "title": "Support Ticket Classification & Prioritization System",
+    "category": "AI / ML",
+    "label": "Natural language processing",
+    "stack": [
+      "Python",
+      "Machine learning",
+      "Jupyter"
+    ],
+    "description": "A notebook project exploring text classification of customer support tickets.",
+    "problem": "Incoming support tickets can benefit from consistent categorisation.",
+    "approach": "Prepared ticket text and explored machine-learning classification in a notebook.",
+    "contribution": "Completed the notebook and analysis workflow.",
+    "features": [
+      "Text preprocessing",
+      "Ticket classification",
+      "Model evaluation"
+    ],
+    "repo": "https://github.com/likithakl357-dev/FUTURE_ML_02",
+    "featured": false,
+    "art": "analytics",
+    "image": {
+      "src": "images/ticket-classification-matrix.webp",
+      "alt": "Confusion matrix showing predicted and true categories for a customer support ticket classifier",
+      "caption": "Ticket classification — category classifier confusion matrix",
+      "width": 899,
+      "height": 790
+    }
+  },
+  {
+    "id": "resume-screening",
+    "title": "Resume Screening System",
+    "category": "AI / ML",
+    "label": "Natural language processing",
+    "stack": [
+      "Python",
+      "TF-IDF",
+      "Cosine similarity",
+      "Jupyter"
+    ],
+    "description": "Notebook prototype that compares resume text and skills against job requirements to explore candidate matching.",
+    "problem": "Manual resume review can be time consuming.",
+    "approach": "Combined TF-IDF text similarity with skill overlap to calculate a weighted match score. Intended as an educational screening aid, not an automated hiring decision.",
+    "contribution": "Implemented and ran the notebook workflow.",
+    "features": [
+      "Text preprocessing",
+      "TF-IDF similarity",
+      "Skill matching",
+      "Notebook-based analysis"
+    ],
+    "repo": "https://github.com/likithakl357-dev/FUTURE_ML_03",
+    "featured": false,
+    "art": "analytics",
+    "image": {
+      "src": "images/resume-screening-distribution.webp",
+      "alt": "Horizontal bar chart showing resume distribution across job categories",
+      "caption": "Resume screening — dataset distribution by job category",
+      "width": 1280,
+      "height": 727
+    }
+  },
+  {
+    "id": "revenue-dashboard",
+    "title": "Business Performance & Revenue Analytics",
+    "category": "Data Analytics",
+    "label": "Analytics dashboard",
+    "stack": [
+      "Data analysis",
+      "Visualisation"
+    ],
+    "description": "A project exploring business performance and revenue through analytics.",
+    "problem": "Business metrics need readable summaries.",
+    "approach": "Organised metrics into an analytics dashboard.",
+    "contribution": "Developed the dashboard project.",
+    "features": [
+      "Revenue insights",
+      "Data visualisation"
+    ],
+    "repo": "https://github.com/likithakl357-dev/business-performance-revenue-dashboard",
+    "featured": false,
+    "art": "analytics",
+    "image": {
+      "src": "images/business-revenue-dashboard.webp",
+      "alt": "BizAnalytics executive summary with pipeline, revenue and business insight cards in a sample-data environment",
+      "caption": "BizAnalytics — executive summary (demo environment)",
+      "width": 1902,
+      "height": 911
+    }
+  },
+  {
+    "id": "diagnostics",
+    "title": "Early Medical Diagnostics Engine",
+    "category": "AI / ML",
+    "label": "Health technology",
+    "stack": [
+      "Python",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "description": "Educational prototype exploring risk assessment for diabetes, heart and kidney disease. Not a clinical diagnostic tool.",
+    "problem": "Health and lifestyle variables can be explored for risk patterns.",
+    "approach": "Built a machine-learning risk assessment prototype for chronic diseases.",
+    "contribution": "Worked on data-driven risk assessment and project presentation.",
+    "features": [
+      "Risk estimation",
+      "Data preprocessing",
+      "Educational use"
+    ],
+    "repo": "https://github.com/likithakl357-dev/EARLY-MEDICAL-DIAGNOSTICS-ENGINE-FOR-CHRONIC-DISEASES",
+    "featured": false,
+    "art": "analytics"
+  },
+  {
+    "id": "antenna",
+    "title": "Smart Antenna Positioning & Alignment",
+    "category": "Embedded Systems",
+    "label": "IoT prototype",
+    "stack": [
+      "ESP32",
+      "Servo",
+      "LDR",
+      "DHT11",
+      "Blynk"
+    ],
+    "description": "IoT prototype for antenna positioning with environmental sensing and cloud monitoring.",
+    "problem": "Antenna position and environment can affect communication performance.",
+    "approach": "Explored servo-based alignment and connected monitoring.",
+    "contribution": "Developed the academic prototype.",
+    "features": [
+      "Servo control",
+      "Environmental sensing",
+      "Cloud monitoring",
+      "Project report and demonstration video"
+    ],
+    "repo": "https://github.com/likithakl357-dev/SMART-ANTENNA-POSITIONING-ALIGNMENT-SYSTEM-WITH-CLOUD-MONITORING",
+    "featured": false,
+    "art": "hardware",
+    "video": {
+      "src": "videos/antenna-demo.mp4",
+      "poster": "images/antenna-demo-poster.jpg",
+      "caption": "Antenna positioning system — working prototype demonstration",
+      "title": "Video demonstration of the antenna positioning prototype and connected monitoring interface",
+      "width": 848,
+      "height": 478
+    }
+  },
+  {
+    "id": "careerconnect",
+    "title": "CareerConnect",
+    "category": "Full Stack",
+    "label": "Career platform",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL"
+    ],
+    "description": "A full-stack career platform project developed as part of backend internship work.",
+    "problem": "Career workflows need organised information and a consistent interface.",
+    "approach": "Developed a web frontend and backend project structure.",
+    "contribution": "Worked on application setup, database and frontend build.",
+    "features": [
+      "Web interface",
+      "PostgreSQL setup",
+      "API architecture"
+    ],
+    "repo": null,
+    "featured": false,
+    "art": "analytics"
+  },
+  {
+    "id": "eventsphere",
+    "title": "EventSphere",
+    "category": "Full Stack",
+    "label": "Event platform",
+    "stack": [
+      "Node.js",
+      "PostgreSQL"
+    ],
+    "description": "Backend internship project exploring event-oriented application workflows.",
+    "problem": "Event information and workflows need structured storage.",
+    "approach": "Established a backend project and database foundation.",
+    "contribution": "Worked on local database and development setup.",
+    "features": [
+      "Database foundation",
+      "Backend workflow"
+    ],
+    "repo": null,
+    "featured": false,
+    "art": "commerce"
+  },
+  {
+    "id": "commerceos",
+    "title": "CommerceOS",
+    "category": "UI / UX",
+    "label": "SaaS design",
+    "stack": [
+      "Figma",
+      "UI design",
+      "Prototyping"
+    ],
+    "description": "A premium SaaS landing-page design concept.",
+    "problem": "Commerce tools need clear and trustworthy product presentation.",
+    "approach": "Designed a light, editorial interface with a structured landing-page flow.",
+    "contribution": "Created the interface concept and prototype.",
+    "features": [
+      "Responsive design concept",
+      "Visual hierarchy",
+      "Reusable patterns"
+    ],
+    "repo": null,
+    "featured": false,
+    "art": "commerce"
+  },
+  {
+    "id": "vessel-glove",
+    "title": "Hybrid Vessel-Mapping Surgical Glove",
+    "category": "Embedded Systems",
+    "label": "Research prototype",
+    "stack": [
+      "ESP32",
+      "PPG",
+      "Ultrasound",
+      "IMU"
+    ],
+    "description": "Research concept combining multiple sensors for vessel proximity and depth estimation. Not a validated medical device.",
+    "problem": "Explores whether multisensor feedback can assist vessel localisation.",
+    "approach": "Proposed a three-finger sensor and haptic feedback architecture.",
+    "contribution": "Worked on prototype concept, engineering design and documentation.",
+    "features": [
+      "Sensor fusion concept",
+      "Haptic feedback",
+      "Wearable design"
+    ],
+    "repo": null,
+    "featured": false,
+    "art": "hardware"
+  },
+  {
+    "id": "propagation",
+    "title": "Transmission Line Propagation Delay",
+    "category": "Communication",
+    "label": "Electronics prototype",
+    "stack": [
+      "ESP8266",
+      "OLED",
+      "Coaxial cable",
+      "XOR"
+    ],
+    "description": "An ESP8266-based educational prototype for transmission-line delay and signal parameter analysis.",
+    "problem": "Transmission-line delay is difficult to observe with basic microcontroller timing.",
+    "approach": "Explored theoretical calculation and display of delay parameters; simulated readings are not direct nanosecond measurements.",
+    "contribution": "Developed the prototype and display workflow.",
+    "features": [
+      "OLED display",
+      "Coaxial line",
+      "Theoretical calculations"
+    ],
+    "repo": null,
+    "featured": false,
+    "art": "hardware"
+  }
+]

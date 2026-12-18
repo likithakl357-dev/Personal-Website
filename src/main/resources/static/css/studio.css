@@ -1,0 +1,62 @@
+/* V5.1 — editorial portrait composition. V4 archive and case styles remain unchanged. */
+:root{--studio-paper:#f2efe8;--studio-ink:#20201e;--studio-accent:#b84025;--studio-dark:#111a23;--studio-signal:#ff9d73}
+:root[data-theme=dark]{--studio-paper:#1d1d1b;--studio-ink:#f4f0e7;--studio-accent:#ff976b}
+.home-page{background:var(--paper)}
+.home-page .header{background:var(--paper);border-color:var(--line)}
+.home-page .nav-resume{background:var(--ink);color:var(--paper)}
+.home-page .nav-resume:hover{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.home-page #nav a{letter-spacing:-.015em}
+/* The opening is a real timeline, not a fake loading indicator. */
+.intro-v5{background:#111a23;color:#f6efe5;isolation:isolate;padding:clamp(20px,4.5vw,72px);overflow:hidden}
+.intro-v5 .intro-top,.intro-v5 .intro-bottom{font-size:.74rem;letter-spacing:.1em;color:#dce4e7;z-index:5}
+.intro-v5 .intro-top button{border:1px solid #72808c;border-radius:0;padding:10px 15px;color:#fff;font-size:.77rem}
+.intro-v5 .intro-top button:hover{background:#f6efe5;color:#111a23}
+.intro-backdrop{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.intro-grid{position:absolute;inset:0;opacity:.19;background-image:linear-gradient(#49627533 1px,transparent 1px),linear-gradient(90deg,#49627533 1px,transparent 1px);background-size:clamp(48px,7vw,104px) clamp(48px,7vw,104px);mask-image:linear-gradient(transparent,#000 30%,#000 75%,transparent)}
+.intro-aperture{position:absolute;inset:0;background:#d64c2b;clip-path:inset(0 100% 0 0);opacity:.92}
+.intro-v5 .intro-center{align-self:center;justify-items:start;justify-self:center;width:min(100%,1050px);text-align:left;gap:18px;position:relative}
+.intro-v5 .greeting-mask{overflow:hidden;width:100%;padding:.12em .12em .16em 0;min-height:clamp(90px,16vw,230px);display:flex;align-items:center}
+.intro-v5 #greeting{font-size:clamp(66px,14vw,190px);line-height:.94;letter-spacing:-.045em;white-space:normal;max-width:100%}
+.intro-v5 #greeting:lang(ta),.intro-v5 #greeting:lang(hi){font-size:clamp(49px,10vw,142px);letter-spacing:0;line-height:1.14}
+.intro-v5 #greeting:lang(en){font-size:clamp(60px,13vw,180px)}
+.intro-v5 #greeting.name-final{font-size:clamp(44px,9.2vw,130px);letter-spacing:-.045em}
+.intro-language-line{display:flex;align-items:center;justify-content:space-between;width:100%;border-top:1px solid #748492;padding-top:13px}
+.intro-v5 #greeting-language{color:#d1dbe3;font-size:.78rem;letter-spacing:.17em}
+.intro-registration{font-family:Space,sans-serif;font-size:22px;color:#ff9d73;line-height:1}
+.intro-v5 .intro-signal{top:auto;bottom:19%;height:clamp(43px,7vw,102px);background:transparent;overflow:visible;left:var(--gutter);right:var(--gutter)}
+#intro-wave{position:absolute;inset:0;width:100%;height:100%;display:block}
+.intro-v5 .signal-track{height:1px;position:absolute;bottom:0;left:0;background:#ff9d73;animation:none;transform-origin:left center;transform:scaleX(0)}
+.intro-shutter{position:absolute;inset:0;background:#d64c2b;z-index:6;pointer-events:none;transform:scaleY(0);transform-origin:bottom}
+html.v5-engine .intro-v5 #greeting.swap{animation:none}
+html.v5-engine .intro-v5.exit{animation:none}
+
+/* The editorial hero is isolated in editorial-hero.css. */
+/* A compact transition from the opening to real work. No replacement waveform or filler. */
+.home-page .work-heading{border-top:1px solid var(--line)}
+html.v5-engine .feature-card.scene-ready .feature-shot,html.v5-engine .feature-card.scene-ready .feature-content h3{animation:none}
+html.v5-engine .feature-card .feature-content,html.v5-engine .feature-card .feature-visual{transform:none}
+html.v5-engine .feature-shot img{transform:scale(1)}
+html.lenis{scroll-behavior:auto!important}
+@media(max-width:600px){
+ .intro-v5 .intro-top,.intro-v5 .intro-bottom{font-size:.61rem;letter-spacing:.03em}
+ .intro-v5 .intro-top button{font-size:.68rem;padding:8px 10px}
+ .intro-v5 #greeting:lang(ta),.intro-v5 #greeting:lang(hi){font-size:clamp(45px,10vw,70px)}
+ .intro-v5 #greeting{font-size:clamp(45px,13vw,90px)}
+ .intro-v5 #greeting:lang(en){font-size:clamp(54px,15vw,100px)}
+ .intro-v5 #greeting.name-final{font-size:clamp(40px,11vw,64px)}
+ .intro-v5 .greeting-mask{min-height:105px}
+ .intro-v5 .intro-center{gap:12px}
+}
+
+@media(prefers-reduced-motion:reduce){.hero-v51 *,.intro-v5 *{animation:none!important;transition:none!important}}
+html[data-motion=reduced] .hero-v51 *{animation:none!important;transition:none!important}
+@font-face{font-family:NotoTamil;src:url('../assets/fonts/NotoSansTamil-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
+@font-face{font-family:NotoHindi;src:url('../assets/fonts/NotoSansDevanagari-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
+.intro-v5 #greeting:lang(ta){font-family:NotoTamil,'Nirmala UI',sans-serif}
+.intro-v5 #greeting:lang(hi){font-family:NotoHindi,'Nirmala UI',sans-serif}
+#home:focus{outline:none}
+.ui-arrow{display:inline-block;position:relative;width:.7em;height:.7em;vertical-align:middle;flex-shrink:0;margin-left:.15em}
+.ui-arrow::before,.ui-arrow::after{content:'';position:absolute;display:block}
+.ui-arrow::before{width:100%;height:1.5px;background:currentColor;top:50%;left:0;transform:rotate(-45deg)}
+.ui-arrow::after{width:.42em;height:.42em;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;top:0;right:0}
+.ui-arrow-down{transform:rotate(90deg)}
