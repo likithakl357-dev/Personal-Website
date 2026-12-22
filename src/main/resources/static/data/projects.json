@@ -42,6 +42,133 @@
     ]
   },
   {
+    "id": "leadflow",
+    "title": "Leadflow",
+    "category": "Full Stack",
+    "label": "Book My Packers · Technical assessment",
+    "stack": [
+      "Next.js",
+      "Node.js",
+      "PostgreSQL",
+      "REST APIs",
+      "HMAC webhooks"
+    ],
+    "description": "A provider-matching system built for a company technical assessment: one service request is routed to exactly three eligible providers, with reliable quota and payment handling.",
+    "problem": "Service marketplaces must distribute leads fairly while preventing duplicate assignments, overbooking, and unintended quota resets during concurrent requests or repeated payment callbacks.",
+    "approach": "Designed atomic PostgreSQL transactions and persisted provider rotation, a real-time-style polling dashboard, a signed payment callback simulation and retryable notifications.",
+    "contribution": "Developed and deployed the full-stack Leadflow technical assessment for Book My Packers / Prowider, including the service-request flow, allocation controls, dashboard, test tools and documentation.",
+    "features": [
+      "Three-provider allocation using eligibility and rotation",
+      "Atomic quota handling with transaction-scoped advisory locks",
+      "Database-enforced duplicate prevention",
+      "Pending allocation recovery and notification retries",
+      "Signed payment webhooks and idempotent quota renewal",
+      "Protected dashboard and test panel",
+      "Local concurrency test: 20 requests, 30 assignments, no partial allocations"
+    ],
+    "repo": "https://github.com/likithakl357-dev/Leadflow",
+    "live": "https://leadflow-2iv8.onrender.com/request-service",
+    "featured": false,
+    "art": "analytics",
+    "image": {
+      "src": "images/leadflow-home.webp",
+      "alt": "Leadflow service request page presenting a one-request, three-provider matching workflow",
+      "caption": "Leadflow — service request and provider matching",
+      "width": 1900,
+      "height": 910
+    },
+    "highlights": [
+      "Atomic allocation",
+      "Webhook idempotency",
+      "Technical assessment"
+    ]
+  },
+  {
+    "id": "careerconnect",
+    "title": "CareerConnect",
+    "category": "Full Stack",
+    "label": "QSkill · Backend internship Task 1",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Node.js",
+      "Prisma",
+      "PostgreSQL"
+    ],
+    "description": "A full-stack job and internship portal with searchable listings, saved jobs, applications and role-based dashboards.",
+    "problem": "Job seekers need a clear way to discover suitable opportunities, save listings and keep track of applications.",
+    "approach": "Built a responsive React and TypeScript frontend, a Node.js API with Prisma and PostgreSQL, and job filters, application workflows and authentication.",
+    "contribution": "Developed the frontend, API, database and deployment as Task 1 of the QSkill backend internship.",
+    "features": [
+      "Job and internship discovery",
+      "Keyword, location, job type and work mode filters",
+      "Saved jobs and application tracking",
+      "Role-based authentication and dashboards",
+      "REST API and PostgreSQL database",
+      "Vercel frontend and Render backend deployment"
+    ],
+    "repo": "https://github.com/likithakl357-dev/CareerConnect",
+    "featured": false,
+    "art": "analytics",
+    "deployment": {
+      "url": "https://vercel.com/likith21/career-connect",
+      "label": "Vercel project dashboard"
+    },
+    "image": {
+      "src": "images/careerconnect-home.webp",
+      "alt": "CareerConnect homepage featuring job search, location filters and job listings",
+      "caption": "CareerConnect — job discovery",
+      "width": 1900,
+      "height": 908
+    },
+    "highlights": [
+      "Job discovery",
+      "Application tracking",
+      "QSkill Task 1"
+    ]
+  },
+  {
+    "id": "eventsphere",
+    "title": "EventSphere",
+    "category": "Full Stack",
+    "label": "QSkill · Backend internship Task 2",
+    "stack": [
+      "Node.js",
+      "PostgreSQL",
+      "Render",
+      "Neon"
+    ],
+    "description": "An event management platform for discovering events, reserving seats, generating QR tickets and coordinating organizer and admin workflows.",
+    "problem": "Event organizers need to manage capacity and approvals while attendees need a simple way to discover events and register without duplicate bookings.",
+    "approach": "Built event discovery and dedicated detail pages with filters, secure role-based registration, capacity checks, approval workflows and QR-based check-in, backed by PostgreSQL.",
+    "contribution": "Developed the application, database workflows and public Render deployment for Task 2 of the QSkill backend internship.",
+    "features": [
+      "Event discovery with search, location and date filters",
+      "Event creation, editing and admin approval",
+      "Attendee, organizer and admin accounts",
+      "Registration, cancellation and duplicate prevention",
+      "Capacity management, QR tickets and check-in",
+      "Analytics dashboard and responsive dark mode"
+    ],
+    "repo": "https://github.com/likithakl357-dev/EventSphere",
+    "featured": false,
+    "art": "commerce",
+    "live": "https://eventsphere-psk2.onrender.com/",
+    "image": {
+      "src": "images/eventsphere-home.webp",
+      "alt": "EventSphere homepage with purple event discovery hero, filters and category selection",
+      "caption": "EventSphere — event discovery",
+      "width": 1897,
+      "height": 911
+    },
+    "highlights": [
+      "QR ticketing",
+      "Event approvals",
+      "QSkill Task 2"
+    ]
+  },
+  {
     "id": "fall-detection",
     "title": "AI Fall Detection V2",
     "category": "AI / ML",
@@ -383,51 +510,6 @@
       "width": 848,
       "height": 478
     }
-  },
-  {
-    "id": "careerconnect",
-    "title": "CareerConnect",
-    "category": "Full Stack",
-    "label": "Career platform",
-    "stack": [
-      "React",
-      "TypeScript",
-      "Node.js",
-      "PostgreSQL"
-    ],
-    "description": "A full-stack career platform project developed as part of backend internship work.",
-    "problem": "Career workflows need organised information and a consistent interface.",
-    "approach": "Developed a web frontend and backend project structure.",
-    "contribution": "Worked on application setup, database and frontend build.",
-    "features": [
-      "Web interface",
-      "PostgreSQL setup",
-      "API architecture"
-    ],
-    "repo": null,
-    "featured": false,
-    "art": "analytics"
-  },
-  {
-    "id": "eventsphere",
-    "title": "EventSphere",
-    "category": "Full Stack",
-    "label": "Event platform",
-    "stack": [
-      "Node.js",
-      "PostgreSQL"
-    ],
-    "description": "Backend internship project exploring event-oriented application workflows.",
-    "problem": "Event information and workflows need structured storage.",
-    "approach": "Established a backend project and database foundation.",
-    "contribution": "Worked on local database and development setup.",
-    "features": [
-      "Database foundation",
-      "Backend workflow"
-    ],
-    "repo": null,
-    "featured": false,
-    "art": "commerce"
   },
   {
     "id": "commerceos",

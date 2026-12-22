@@ -1,6 +1,6 @@
 # Likith Charan — Portfolio V5.5
 
-An original editorial portfolio refined from V5.4, retaining the approved centred photographic hero and redesigning the project archive as a colourful editorial mosaic with a compact index and preserving the advanced scroll reveals. The crossed-arm portrait has a new transparent cutout; the original photograph is preserved and its face is layered into the cutout using a soft CSS mask. The close-up remains the navigation avatar.
+An original editorial portfolio refined from V5.3, retaining the approved centred photographic hero and adding a visual project gallery, compact index and more advanced scroll reveals. The crossed-arm portrait has a new transparent cutout; the original photograph is preserved and its face is layered into the cutout using a soft CSS mask. The close-up remains the navigation avatar.
 
 ## Start on Windows (VS Code)
 
@@ -37,12 +37,12 @@ Static hosting: publish `src/main/resources/static` without a frontend build. Re
 - A continuous neutral studio backdrop with centre-cropped portrait, integrated navigation, a full-width static name across the lower foreground, compact contextual side notes and independent photo/name scroll layers. On small screens the portrait fades into the canvas beneath oversized two-line typography.
 - ScrollTrigger coordinates the hero layers, actual project screenshot masks, title wipes, parallax and staggered content reveals. No forced horizontal scrolling, pinning or scroll trapping.
 - Lenis smooths desktop mouse-wheel scrolling and stays synchronized with ScrollTrigger; touch/mobile and reduced-motion browsing keep native scrolling.
-- The Lab uses alternating two- and three-card colour-led gallery rows, original project captures and honest typographic covers for projects without supplied media. Responsive layouts adapt to smaller screens and filtered results use a regular grid. Switch to the compact Index to scan all projects or preview real screenshots on desktop hover. Search, filters, sort, expansion and view preferences work independently of GSAP. Flip animates layout changes and new gallery tiles reveal when entering the viewport.
+- The Lab has a gallery with original project captures and honest typographic covers for projects without supplied media. Switch to the compact Index to scan all projects or preview real screenshots on desktop hover. Search, filters, sort, expansion and view preferences work independently of GSAP. Flip animates layout changes and new gallery tiles reveal when entering the viewport.
 - GSAP 3.15.1 (core, ScrollTrigger, SplitText, Flip) and Lenis are supplied locally in `vendor/` with package metadata, original license notices and attribution. No CDN or network access is necessary for normal local use.
 
 ## Contents
 
-All 17 projects, 12 existing repository references, 10 project images, the original antenna MP4 and supplied résumé have been preserved. Project records without supplied media use typography-based catalogue covers and text-led case studies, not invented screenshots.
+All 18 projects, 15 repository references, 13 project images, the original antenna MP4 and supplied résumé have been preserved. Project records without supplied media use typography-based catalogue covers and text-led case studies, not invented screenshots.
 
 | To edit | File |
 |---|---|

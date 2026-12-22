@@ -47,16 +47,15 @@ async function wait(fn){for(let i=0;i<100;i++){if(fn())return;await new Promise(
   for(const p of catalog){if(p.image)paths.push('/'+p.image.src);if(p.video)paths.push('/'+p.video.src,'/'+p.video.poster);}
   for(const path of new Set(paths)){const r=await fetch(new URL(path,base));assert.equal(r.status,200,path);assert.ok((await r.arrayBuffer()).byteLength>0,path)}
   const {elements:e,root,storage}=init(['featured','feature-nav','feature-progress','work','project-grid','filters','search','sort','more','result-count','count','archive','theme','motion','view-gallery','view-index']);
-  await wait(()=>e.count.textContent==='17');
+  await wait(()=>e.count.textContent==='18');
   assert.equal(e.featured.children.length,3);assert.equal(e['project-grid'].children.length,9);
   assert.equal(e['project-grid'].dataset.view,'gallery');
-  assert.equal(e['project-grid'].dataset.layout,'mosaic');
   e['view-index'].click();assert.equal(e['project-grid'].dataset.view,'index');assert.equal(e['view-index'].getAttribute('aria-pressed'),'true');assert.equal(storage.get('lc-lab-view'),'index');
   e['view-gallery'].click();assert.equal(e['project-grid'].dataset.view,'gallery');
   assert.equal(e['project-grid'].children[0].dataset.category,catalog[0].category);assert.equal(e['project-grid'].children[0].dataset.id,catalog[0].id);
-  e.more.click();assert.equal(e['project-grid'].children.length,17);
+  e.more.click();assert.equal(e['project-grid'].children.length,18);
   e.more.click();assert.equal(e['project-grid'].children.length,9);
-  e.search.value='wafer';e.search.event('input');assert.equal(e['project-grid'].children.length,1);assert.match(e['project-grid'].textContent,/Wafer Defect/);assert.equal(e['project-grid'].dataset.layout,'regular');
+  e.search.value='wafer';e.search.event('input');assert.equal(e['project-grid'].children.length,1);assert.match(e['project-grid'].textContent,/Wafer Defect/);
   e.search.value='no-such-project';e.search.event('input');assert.match(e['project-grid'].textContent,/No matching projects/);
   e.search.value='';e.search.event('input');e.filters.children.find(b=>b.textContent==='AI / ML').click();
   assert.equal(e['project-grid'].children.length,catalog.filter(p=>p.category==='AI / ML').length);
@@ -70,6 +69,8 @@ async function wait(fn){for(let i=0;i<100;i++){if(fn())return;await new Promise(
     await wait(()=>detail.children.length===3);
     assert.ok(detail.textContent.includes(p.title));assert.ok(detail.textContent.includes('My contribution'));
     if(p.repo)assert.ok(detail.querySelectorAll('a').some(a=>a.href===p.repo));
+    if(p.live)assert.ok(detail.querySelectorAll("a").some(a=>a.href===p.live));
+    if(p.deployment)assert.ok(detail.querySelectorAll("a").some(a=>a.href===p.deployment.url));
     if(p.video){
       const v=detail.querySelector('video');assert.ok(v);
       assert.equal(v.src,p.video.src);assert.equal(v.poster,p.video.poster);
@@ -94,5 +95,5 @@ async function wait(fn){for(let i=0;i<100;i++){if(fn())return;await new Promise(
   await new Promise(r=>setTimeout(r,420));assert.equal(auto.elements.greeting.textContent,'Likith Charan');
   await new Promise(r=>setTimeout(r,1300));assert.equal(auto.elements.intro.hidden,true);
   assert.equal(auto.elements.main.inert,false);assert.equal(auto.session.get('lc-intro-v51'),'seen');
-  console.log('PASS: all HTTP resources, featured projects, archive expansion, search, empty results, category filter, both sort directions, theme, motion, all 17 cases, image links, video controls, missing case, entrance skip, reduced-motion and timed exit.');
+  console.log('PASS: all HTTP resources, featured projects, archive expansion, search, empty results, category filter, both sort directions, theme, motion, all 18 cases, image links, video controls, missing case, entrance skip, reduced-motion and timed exit.');
 })().catch(e=>{console.error(e);process.exitCode=1});

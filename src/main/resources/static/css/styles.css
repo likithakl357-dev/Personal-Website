@@ -302,3 +302,7 @@ html[data-motion=reduced]::view-transition-old(root),html[data-motion=reduced]::
 #greeting:lang(en){font-size:clamp(2.5rem,9vw,9.5rem)}
 
 @media(min-width:821px){.hero{grid-template-rows:minmax(0,1fr) auto}.portrait-frame{width:100%;min-height:490px}.hero-copy{position:relative;z-index:1}}
+
+/* Case study links wrap on narrow screens. */
+.case-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.case-actions .button{max-width:100%;white-space:normal}

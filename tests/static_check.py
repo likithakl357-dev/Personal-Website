@@ -5,10 +5,10 @@ from urllib.parse import urlparse, unquote, parse_qs
 import json, re
 root=Path(__file__).resolve().parents[1]/'src/main/resources/static'
 projects=json.loads((root/'data/projects.json').read_text())
-assert len(projects)==17 and len({p['id'] for p in projects})==17
+assert len(projects)==18 and len({p['id'] for p in projects})==18
 assert len([p for p in projects if p['featured']])==3
-assert len([p for p in projects if p.get('repo')])==12
-assert len([p for p in projects if p.get('image')])==10
+assert len([p for p in projects if p.get('repo')])==15
+assert len([p for p in projects if p.get('image')])==13
 assert len([p for p in projects if p.get('video')])==1
 assert next(p for p in projects if p.get('video'))['id']=='antenna'
 ids={p['id'] for p in projects}
@@ -59,4 +59,4 @@ assert not re.search(r'class="eyebrow[^"]*"><i>',home)
 for page in root.glob('*.html'):
     assert 'css/styles.css' in page.read_text() and 'class="brand-avatar"' in page.read_text()
 assert '5.5.0' in (root.parents[3]/'pom.xml').read_text()
-print('PASS: 17 projects, 3 featured, 12 repository references, 3 HTML pages, internal anchors, 10 real project images, one prototype video, fonts and PDF.')
+print('PASS: 18 projects, 3 featured, 15 repository references, 3 HTML pages, internal anchors, 13 real project images, one prototype video, fonts and PDF.')

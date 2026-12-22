@@ -1,9 +1,8 @@
-# V5.5 — Explore the lab, in colour
+# V5.5 — Recent project update
 
-- Replaces V5.4's charcoal catalogue with a bright, warm canvas and a strong editorial heading.
-- Uses a responsive project mosaic: two wide projects, three compact projects, larger images, and individual green, lavender, blue, peach, yellow and other colour palettes.
-- Each tile combines the original screenshot or demonstration poster, project title, category, tech stack and case-study link. Projects without supplied screenshots have typographic covers.
-- Redesigned sticky controls with category colour markers, accessible search, sorting, gallery/index switch, and show-all button.
-- The compact index uses matching project-colour thumbnails and action buttons. Dark theme has a complementary background.
-- Preserves the approved hero, original portrait and every scroll animation, all 17 projects, 12 repository links, original images, video, résumé, case pages and existing backend functionality.
-- Updates application metadata to 5.5.0. Static publishing and Docker/Spring Boot instructions remain in README.
+- Replaces the CareerConnect and EventSphere placeholder records with detailed QSkill Task 1 and Task 2 case studies and the actual supplied homepage captures.
+- Adds Leadflow, accurately described as a Book My Packers / Prowider technical assessment, not an employment role.
+- Adds all three GitHub repository links and public demos for EventSphere and Leadflow. The supplied CareerConnect URL is labelled as a Vercel project dashboard, because the public frontend URL could not be verified.
+- Prioritizes the three updated projects only in the project archive. Retains FreshNest, AI Fall Detection and Wafer Defect Detection as the original three Selected Work highlights.
+- Preserves the original hero, photographs, animations, résumé, video, existing projects and deployment architecture.
+- Updates catalogue to 18 projects, 15 repository references, 13 project images and 3 featured projects; application version 5.5.0.

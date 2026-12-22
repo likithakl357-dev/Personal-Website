@@ -16,6 +16,7 @@
   };
   const projectHref = p => 'project.html?id=' + encodeURIComponent(p.id);
   const safeRepo = url => typeof url === 'string' && /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/?$/.test(url);
+  const safeExternal = url => { try { const parsed=new URL(url); return parsed.protocol==='https:' && !parsed.username && !parsed.password; } catch (_) { return false; } };
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const noMotion = () => reduced.matches || document.documentElement.dataset.motion === 'reduced';
   const store = (key, value, session = false) => { try { (session ? sessionStorage : localStorage).setItem(key, value); } catch (_) {} };
@@ -299,7 +300,6 @@
       if(sort.value==='az')result.sort((a,b)=>a.title.localeCompare(b.title));if(sort.value==='za')result.sort((a,b)=>b.title.localeCompare(a.title));
       const shown = expanded ? result : result.slice(0,9);
       $('#hover-preview')?.classList.remove('show');if($('#hover-preview'))$('#hover-preview').hidden=true;const oldState=motionEngine?.beforeArchive(grid);
-      grid.dataset.layout=(category==="All"&&!term&&sort.value==="featured")?"mosaic":"regular";
       grid.replaceChildren(...shown.map(p=>{if(!rowById.has(p.id))rowById.set(p.id,smallCard(p));return rowById.get(p.id);}));
       try{motionEngine?.afterArchive(grid,oldState);}catch(_){}if(!shown.length)grid.append(el('p','lab-empty','No matching projects. Try a different search or category.'));
       $('#result-count').textContent=shown.length+' of '+result.length+' project'+(result.length===1?'':'s')+(term?' matching your search':'');
@@ -398,7 +398,11 @@
     const head=el('section','case-hero'),copy=el('div'),stack=el('div','case-stack');
     p.stack.forEach(x=>stack.append(el('span','',x)));
     append(copy,el('p','eyebrow',p.category+' / '+p.label),el('h1','',p.title),el('p','case-description',p.description),stack);
-    if(safeRepo(p.repo))copy.append(link('View GitHub repository ↗',p.repo,'button primary',true));
+    const actions=el('div','case-actions');
+    if(safeExternal(p.live))actions.append(link('Live demo ↗',p.live,'button primary',true));
+    if(safeRepo(p.repo))actions.append(link('View GitHub repository ↗',p.repo,'button '+(p.live?'secondary':'primary'),true));
+    if(p.deployment && safeExternal(p.deployment.url))actions.append(link(p.deployment.label+' ↗',p.deployment.url,'button secondary',true));
+    if(actions.children.length)copy.append(actions);
     else copy.append(el('p','small muted','Repository not currently linked.'));
     const media=caseMedia(p);head.append(copy);if(media)head.append(media);else head.classList.add('no-media');
     const info=el('section','case-info');

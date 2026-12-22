@@ -1,14 +1,8 @@
 # V5.5 quality assurance
 
-## Checks
-- Chromium responsive smoke tests at 1900, 1920, 1536, 1440, 1024, 768, 390 and 320 px widths. Verified unchanged hero geometry, gallery and index, search, filters, sorting, expansion, dark theme, reduced motion, intro, deep links and case-page navigation.
-- Visually inspected the light desktop gallery at multiple vertical positions, mobile gallery, compact index, text-led cards and dark theme. Verified desktop curated mosaic widths and mobile/tablet expansion and filtered grid widths. No horizontal overflow in tested layouts.
-- Static catalog validation, HTTP/JavaScript integration, JavaScript syntax checks and ZIP integrity checked.
-- Hero and intro HTML, existing hero and base styles, original portrait assets, scroll motion engine, data, case pages, résumé, screenshots and original video preserved byte-for-byte.
-- Version metadata updated consistently to 5.5.0.
-
-## Before publishing
-- Actual Windows laptop and Safari performance not tested. Test local preview before deploying.
-- Maven unavailable in this environment: Java build and unit tests were not run. Only backend version metadata changed.
-- Review login/demo information visible in provided TrialTrack and SkillBridge screenshots before making the portfolio public. Existing project media is preserved.
-- Not deployed or published.
+- Static validation: passed for 18 unique projects, 3 original featured records, 15 GitHub references, 13 project images, original video, fonts, résumé and local page links.
+- JavaScript syntax check: passed.
+- Local HTTP preview and deterministic component tests: passed for all 18 case studies, project links, image links, archive filtering, sorting, expansion, theme, motion and entrance behavior.
+- Live browser regression could not run because the installed Chromium executable is missing its underlying binary. Maven was not installed, so Spring Boot tests were updated but not run.
+- CareerConnect's supplied Vercel project dashboard link is preserved with an accurate label; a public frontend URL has not been verified.
+- The portfolio source package was updated, not the live Vercel deployment. No assessment passwords or credentials were included in the project descriptions.
